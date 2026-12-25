@@ -1,0 +1,9 @@
+numpy
+scipy
+tifffile
+imagecodecs
+pillow
+zarr
+vc-delta3d
+fsspec
+aiohttp
