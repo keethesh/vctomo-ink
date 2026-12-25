@@ -32,7 +32,7 @@ Intervals are paired 95% block bootstraps (256 px blocks, resampled within each 
 
 - **The 8.14 µm / 99 keV scan:** 0.819 for Reader v3 against 0.827 on the original volume; no window differs clearly.
 - **Averaging ink maps from two scans:** no better than the best single scan with mirroring (-0.001 [-0.007, 0.004]).
-- **Unread scrolls:** Reader v3 on 37 public patches (PHerc. 0813, 1203, 0191, 0125, 0257) on their `vctomo` volumes showed no letters.
+- **Unread scrolls:** Reader v3 on 37 public patches (PHerc. 0813, 1203, 0191, 0125, 0257) on their `vctomo` volumes showed no letters. Maps in `patch_maps/`, both layer orders.
 
 ## Limits
 
@@ -45,6 +45,7 @@ Intervals are paired 95% block bootstraps (256 px blocks, resampled within each 
 ## Reproduce
 
 `pip install -r requirements.txt`, install villa's `vesuvius`, then `./run.sh`. The ink maps used here are in `maps/`.
+`./read_patches.sh` (after `./run.sh`) redoes the 37 patches from unread scrolls, about 63 cm².
 
 ## Credits
 
